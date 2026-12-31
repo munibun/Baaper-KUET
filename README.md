@@ -14,17 +14,18 @@ This is an early test version. It runs without internet. Google Chrome, Microsof
 
 ## Windows
 
-1. Download the file ending in `Windows.zip`.
-2. Right-click it and choose **Extract All**. Do not start the game from inside the zip.
-3. Open the new folder and double-click `Play Baaper KUET.bat`.
-4. If Windows shows a warning, choose **More info**, then **Run anyway**.
+1. Download the file ending in `Windows-Setup.exe` and open it.
+2. If Windows shows a warning, choose **More info**, then **Run anyway**.
+3. Click through the setup. It needs no administrator password, and puts the game on the desktop and in the Start menu.
 
-If that does not work, open the `game` folder and double-click `Baaper KUET.html`.
+If the setup does not work, download the file ending in `Windows.zip`, right-click it, choose **Extract All**, and double-click `Play Baaper KUET.bat` in the new folder.
 
 ## Removing the game
 
-On a Mac, open `Uninstall Baaper KUET` from the downloaded `.dmg`. It also removes your saved games.
-On Windows, delete the extracted folder. Saved games are in `%LOCALAPPDATA%\KUET Campus Walk`; delete that folder too if you no longer want them.
+**This also removes your saved games.**
+
+- **Mac:** open `Uninstall Baaper KUET` from the downloaded `.dmg`.
+- **Windows:** open `Uninstall Baaper KUET` from the Start menu.
 
 ## Found a bug?
 
